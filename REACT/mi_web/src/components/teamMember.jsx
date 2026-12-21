@@ -6,7 +6,7 @@ function TeamMember(props) {
         <div className='cont-teamMember'>
             <img
                 className='img-member'
-                src={require(`../images/${props.image}.png`)}
+                src={new URL(`../images/${props.image}.png`, import.meta.url).href}
                 alt={`Foto de ${props.image}`} />
             <div className='cont-text'>
                 <p className='name-member'>{props.name}</p>
