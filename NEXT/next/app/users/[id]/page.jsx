@@ -5,7 +5,8 @@ async function getUser(id) {
     return data.data
 }
 
-async function UserPage({ params }) {
+async function UserPage(props) {
+    const params = await props.params
     const user = await getUser(params.id)
     return (
         <div className="bg-slate-400 p-10 rounded-md text-white">
