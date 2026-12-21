@@ -9,7 +9,8 @@ async function loadPost(id) {
     return data
 }
 
-async function Page({ params }) {
+async function Page(props) {
+    const params = await props.params
     //console.log(props)
     const post = await loadPost(params.id)
     return (
